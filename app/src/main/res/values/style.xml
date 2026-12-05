@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Dark-first Unicode Studio palette -->
+    <!-- Unicode Studio: Midnight Black + Neon Green -->
     <style name="Theme" parent="Theme.AppCompat">
-        <item name="colorPrimary">#1B2435</item>
-        <item name="colorPrimaryDark">#111827</item>
-        <item name="colorAccent">#A78BFA</item>
-        <item name="colorControlActivated">#A78BFA</item>
-        <item name="colorControlHighlight">#33A78BFA</item>
-        <item name="colorButtonNormal">#344158</item>
-        <item name="android:colorAccent">#A78BFA</item>
-        <item name="android:windowBackground">#111827</item>
-        <item name="android:colorBackground">#111827</item>
-        <item name="android:textColorPrimary">#F8FAFC</item>
-        <item name="android:textColorSecondary">#CBD5E1</item>
-        <item name="android:statusBarColor">#111827</item>
-        <item name="android:navigationBarColor">#111827</item>
+        <item name="colorPrimary">#101711</item>
+        <item name="colorPrimaryDark">#070A08</item>
+        <item name="colorAccent">#B7FF00</item>
+        <item name="colorControlActivated">#B7FF00</item>
+        <item name="colorControlHighlight">#33B7FF00</item>
+        <item name="colorButtonNormal">#1C2A17</item>
+        <item name="android:colorAccent">#B7FF00</item>
+        <item name="android:windowBackground">#070A08</item>
+        <item name="android:colorBackground">#070A08</item>
+        <item name="android:textColorPrimary">#F2F7EF</item>
+        <item name="android:textColorSecondary">#A8B5A2</item>
+        <item name="android:statusBarColor">#070A08</item>
+        <item name="android:navigationBarColor">#070A08</item>
         <item name="android:windowLightStatusBar">false</item>
         <item name="backspace">@drawable/ic_action_backspace</item>
         <item name="cancel">@drawable/ic_action_cancel</item>
@@ -24,21 +24,21 @@
         <item name="windowNoTitle">true</item>
     </style>
 
-    <!-- Bright, high-contrast light palette -->
+    <!-- Optional light theme retains the same green accent -->
     <style name="Theme.Light" parent="Theme.AppCompat.Light">
-        <item name="colorPrimary">#FFFFFF</item>
-        <item name="colorPrimaryDark">#E9ECF4</item>
-        <item name="colorAccent">#6D4AFF</item>
-        <item name="colorControlActivated">#6D4AFF</item>
-        <item name="colorControlHighlight">#226D4AFF</item>
-        <item name="colorButtonNormal">#E8EAF2</item>
-        <item name="android:colorAccent">#6D4AFF</item>
-        <item name="android:windowBackground">#F6F7FB</item>
-        <item name="android:colorBackground">#F6F7FB</item>
-        <item name="android:textColorPrimary">#172033</item>
-        <item name="android:textColorSecondary">#526078</item>
-        <item name="android:statusBarColor">#F6F7FB</item>
-        <item name="android:navigationBarColor">#F6F7FB</item>
+        <item name="colorPrimary">#F5F8F1</item>
+        <item name="colorPrimaryDark">#E5ECDD</item>
+        <item name="colorAccent">#568A00</item>
+        <item name="colorControlActivated">#568A00</item>
+        <item name="colorControlHighlight">#22568A00</item>
+        <item name="colorButtonNormal">#E4ECDD</item>
+        <item name="android:colorAccent">#568A00</item>
+        <item name="android:windowBackground">#F7FAF4</item>
+        <item name="android:colorBackground">#F7FAF4</item>
+        <item name="android:textColorPrimary">#172014</item>
+        <item name="android:textColorSecondary">#52604B</item>
+        <item name="android:statusBarColor">#F7FAF4</item>
+        <item name="android:navigationBarColor">#F7FAF4</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="backspace">@drawable/ic_action_backspace_light</item>
         <item name="cancel">@drawable/ic_action_cancel_light</item>
@@ -49,19 +49,19 @@
     </style>
 
     <style name="Theme.Light.DarkActionBar" parent="Theme.AppCompat.Light.DarkActionBar">
-        <item name="colorPrimary">#FFFFFF</item>
-        <item name="colorPrimaryDark">#E9ECF4</item>
-        <item name="colorAccent">#6D4AFF</item>
-        <item name="colorControlActivated">#6D4AFF</item>
-        <item name="colorControlHighlight">#226D4AFF</item>
-        <item name="colorButtonNormal">#E8EAF2</item>
-        <item name="android:colorAccent">#6D4AFF</item>
-        <item name="android:windowBackground">#F6F7FB</item>
-        <item name="android:colorBackground">#F6F7FB</item>
-        <item name="android:textColorPrimary">#172033</item>
-        <item name="android:textColorSecondary">#526078</item>
-        <item name="android:statusBarColor">#F6F7FB</item>
-        <item name="android:navigationBarColor">#F6F7FB</item>
+        <item name="colorPrimary">#F5F8F1</item>
+        <item name="colorPrimaryDark">#E5ECDD</item>
+        <item name="colorAccent">#568A00</item>
+        <item name="colorControlActivated">#568A00</item>
+        <item name="colorControlHighlight">#22568A00</item>
+        <item name="colorButtonNormal">#E4ECDD</item>
+        <item name="android:colorAccent">#568A00</item>
+        <item name="android:windowBackground">#F7FAF4</item>
+        <item name="android:colorBackground">#F7FAF4</item>
+        <item name="android:textColorPrimary">#172014</item>
+        <item name="android:textColorSecondary">#52604B</item>
+        <item name="android:statusBarColor">#F7FAF4</item>
+        <item name="android:navigationBarColor">#F7FAF4</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="backspace">@drawable/ic_action_backspace_light</item>
         <item name="cancel">@drawable/ic_action_cancel_light</item>
